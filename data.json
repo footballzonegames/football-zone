@@ -1,16 +1,9 @@
 {
- "updated": "2026-11-30T08:15+01:00",
- "label": "30 nov",
+ "updated": "2026-12-01T09:12+01:00",
+ "label": "1 dic",
  "leagues": {
   "laliga": {
    "R": [
-    [
-     "Levante",
-     "Elche",
-     1,
-     1,
-     "lun 23 nov"
-    ],
     [
      "Levante",
      "Racing",
@@ -73,17 +66,16 @@
      2,
      4,
      "dom 29 nov"
-    ]
-   ],
-   "P": [
+    ],
     [
      "Espanyol",
      "Getafe",
-     null,
-     null,
-     null,
-     "lun 30 · 21:00"
-    ],
+     0,
+     0,
+     "lun 30 nov"
+    ]
+   ],
+   "P": [
     [
      "R. Sociedad",
      "Real Madrid",
@@ -155,9 +147,17 @@
      null,
      null,
      "dom 6 · 16:15"
+    ],
+    [
+     "Getafe",
+     "Valencia",
+     null,
+     null,
+     null,
+     "dom 6 · 18:30"
     ]
    ],
-   "S": "Barcelona|13|0|1|39;Atlético|11|1|2|34;Real Madrid|11|0|3|33;Betis|8|3|3|27;Sevilla|6|4|4|22;R. Sociedad|7|1|6|22;Racing|6|2|6|20;Athletic|5|4|4|19;Alavés|5|4|5|19;Villarreal|5|3|6|18;Osasuna|4|4|6|16;Espanyol|4|3|6|15;Deportivo|3|6|5|15;Rayo|4|3|6|15;Celta|2|7|5|13;Valencia|3|4|7|13;Levante|2|6|6|12;Getafe|3|3|7|12;Elche|2|5|7|11;Málaga|0|5|9|5",
+   "S": "Barcelona|13|0|1|39;Atlético|11|1|2|34;Real Madrid|11|0|3|33;Betis|8|3|3|27;Sevilla|6|4|4|22;R. Sociedad|7|1|6|22;Racing|6|2|6|20;Athletic|5|4|4|19;Alavés|5|4|5|19;Villarreal|5|3|6|18;Espanyol|4|4|6|16;Osasuna|4|4|6|16;Deportivo|3|6|5|15;Rayo|4|3|6|15;Celta|2|7|5|13;Valencia|3|4|7|13;Getafe|3|4|7|13;Levante|2|6|6|12;Elche|2|5|7|11;Málaga|0|5|9|5",
    "G": "Raphinha|Barcelona|18;Kylian Mbappé|Real Madrid|14;Yassir Zabiri|Racing|12;Lamine Yamal|Barcelona|11;Ante Budimir|Osasuna|9;Fermín López|Barcelona|8;Roberto Fernández|Espanyol|7;Sergio Camello|Rayo|7"
   },
   "premier": {
@@ -321,20 +321,6 @@
   "seriea": {
    "R": [
     [
-     "Atalanta",
-     "Inter",
-     4,
-     4,
-     "dom 22 nov"
-    ],
-    [
-     "Monza",
-     "Fiorentina",
-     3,
-     0,
-     "lun 23 nov"
-    ],
-    [
      "Venezia",
      "Bologna",
      0,
@@ -389,25 +375,23 @@
      3,
      0,
      "dom 29 nov"
-    ]
-   ],
-   "P": [
+    ],
     [
      "Lecce",
      "Atalanta",
-     null,
-     null,
-     null,
-     "lun 30 · 18:30"
+     1,
+     2,
+     "lun 30 nov"
     ],
     [
      "Cagliari",
      "Milan",
-     null,
-     null,
-     null,
-     "lun 30 · 20:45"
-    ],
+     0,
+     1,
+     "lun 30 nov"
+    ]
+   ],
+   "P": [
     [
      "Bologna",
      "Roma",
@@ -471,10 +455,26 @@
      null,
      null,
      "dom 6 · 20:45"
+    ],
+    [
+     "Venezia",
+     "Sassuolo",
+     null,
+     null,
+     null,
+     "lun 7 · 18:30"
+    ],
+    [
+     "Fiorentina",
+     "Cagliari",
+     null,
+     null,
+     null,
+     "lun 7 · 20:45"
     ]
    ],
-   "S": "Lazio|11|2|0|35;Roma|10|3|0|33;Inter|10|2|1|32;Como|9|2|2|29;Milan|8|3|1|27;Frosinone|7|2|4|23;Juventus|6|3|4|21;Napoli|5|4|4|19;Bologna|5|4|4|19;Genoa|5|1|7|16;Cagliari|5|1|6|16;Atalanta|4|3|5|15;Torino|4|2|7|14;Monza|3|1|9|10;Lecce|3|1|8|10;Fiorentina|2|3|8|9;Udinese|2|3|8|9;Sassuolo|2|3|8|9;Parma|2|2|9|8;Venezia|2|1|10|7",
-   "G": "Donyell Malen|Roma|13;Gustavo Varela|Monza|11;Antonio Raimondo|Frosinone|8;Marcus Thuram-Ulien|Inter|8;Anastasios Douvikas|Como|7;Nikola Krstović|Atalanta|7;Francesco Esposito|Inter|6;Alphadjo Cisse|Milan|6"
+   "S": "Lazio|11|2|0|35;Roma|10|3|0|33;Inter|10|2|1|32;Milan|9|3|1|30;Como|9|2|2|29;Frosinone|7|2|4|23;Juventus|6|3|4|21;Napoli|5|4|4|19;Bologna|5|4|4|19;Atalanta|5|3|5|18;Genoa|5|1|7|16;Cagliari|5|1|7|16;Torino|4|2|7|14;Monza|3|1|9|10;Lecce|3|1|9|10;Fiorentina|2|3|8|9;Udinese|2|3|8|9;Sassuolo|2|3|8|9;Parma|2|2|9|8;Venezia|2|1|10|7",
+   "G": "Donyell Malen|Roma|13;Gustavo Varela|Monza|11;Nikola Krstović|Atalanta|8;Antonio Raimondo|Frosinone|8;Marcus Thuram-Ulien|Inter|8;Anastasios Douvikas|Como|7;Francesco Esposito|Inter|6;Alphadjo Cisse|Milan|6"
   },
   "bundes": {
    "R": [
@@ -826,25 +826,23 @@
      2,
      0,
      "dom 29 nov"
-    ]
-   ],
-   "P": [
+    ],
     [
      "Casa Pia",
      "Braga",
-     null,
-     null,
-     null,
-     "lun 30 · 21:15"
+     1,
+     1,
+     "lun 30 nov"
     ],
     [
      "Benfica",
      "Famalicão",
-     null,
-     null,
-     null,
-     "lun 30 · 21:15"
-    ],
+     4,
+     0,
+     "lun 30 nov"
+    ]
+   ],
+   "P": [
     [
      "Sporting CP",
      "Marítimo",
@@ -908,10 +906,18 @@
      null,
      null,
      "dom 6 · 21:30"
+    ],
+    [
+     "Alverca",
+     "Moreirense",
+     null,
+     null,
+     null,
+     "lun 7 · 21:15"
     ]
    ],
-   "S": "FC Porto|12|0|0|36;Benfica|9|1|1|28;Sporting CP|7|3|2|24;Santa Clara|7|3|2|24;Gil Vicente|6|3|3|21;Arouca|6|3|3|21;Académico Viseu|6|2|4|20;Braga|5|2|4|17;Alverca|4|3|5|15;Moreirense|4|2|6|14;Famalicão|3|4|4|13;Nacional|4|1|7|13;Estrela Amadora|2|5|5|11;Vitória SC|2|4|6|10;Marítimo|2|2|7|8;Casa Pia|2|2|7|8;Rio Ave|2|2|8|8;Estoril Praia|0|2|9|2",
-   "G": "Vangelis Pavlidis|Benfica|11;Luis Suárez|Sporting CP|9;Gianluca Prestianni|Benfica|7;Gabriel Veiga|FC Porto|6;Borja Sainz|FC Porto|6;Georgios Koutsias|Famalicão|5;Barbero|Arouca|5;Leandro Antonetti|Estrela Amadora|5"
+   "S": "FC Porto|12|0|0|36;Benfica|10|1|1|31;Sporting CP|7|3|2|24;Santa Clara|7|3|2|24;Gil Vicente|6|3|3|21;Arouca|6|3|3|21;Académico Viseu|6|2|4|20;Braga|5|3|4|18;Alverca|4|3|5|15;Moreirense|4|2|6|14;Famalicão|3|4|5|13;Nacional|4|1|7|13;Estrela Amadora|2|5|5|11;Vitória SC|2|4|6|10;Casa Pia|2|3|7|9;Marítimo|2|2|7|8;Rio Ave|2|2|8|8;Estoril Praia|0|2|9|2",
+   "G": "Vangelis Pavlidis|Benfica|13;Luis Suárez|Sporting CP|9;Gianluca Prestianni|Benfica|7;Gabriel Veiga|FC Porto|6;Borja Sainz|FC Porto|6;Georgios Koutsias|Famalicão|5;Barbero|Arouca|5;Leandro Antonetti|Estrela Amadora|5"
   },
   "ered": {
    "R": [
