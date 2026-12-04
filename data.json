@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T09:11+01:00",
- "label": "3 dic",
+ "updated": "2026-12-04T08:02+01:00",
+ "label": "4 dic",
  "leagues": {
   "laliga": {
    "R": [
@@ -163,13 +163,6 @@
   "premier": {
    "R": [
     [
-     "Arsenal",
-     "Man. City",
-     2,
-     2,
-     "dom 29 nov"
-    ],
-    [
      "Coventry",
      "Ipswich",
      2,
@@ -231,17 +224,16 @@
      0,
      0,
      "mié 2 dic"
-    ]
-   ],
-   "P": [
+    ],
     [
      "Tottenham",
      "Fulham",
-     null,
-     null,
-     null,
-     "jue 3 · 21:00"
-    ],
+     1,
+     1,
+     "jue 3 dic"
+    ]
+   ],
+   "P": [
     [
      "Chelsea",
      "Liverpool",
@@ -313,9 +305,17 @@
      null,
      null,
      "dom 6 · 15:00"
+    ],
+    [
+     "Tottenham",
+     "Arsenal",
+     null,
+     null,
+     null,
+     "dom 6 · 17:30"
     ]
    ],
-   "S": "Arsenal|9|3|1|30;Man. City|8|2|3|26;Liverpool|7|4|2|25;Brighton|7|2|4|23;Bournemouth|6|4|3|22;Brentford|5|6|2|21;Leeds|5|5|3|20;Chelsea|6|1|6|19;Newcastle|5|4|4|19;Hull|4|6|3|18;Tottenham|5|3|4|18;Aston Villa|4|6|3|18;Everton|4|5|4|17;Coventry|5|0|8|15;Nott. Forest|3|4|6|13;Ipswich|3|3|7|12;Fulham|2|5|5|11;Sunderland|2|3|8|9;Man. United|1|5|7|8;Crystal Palace|2|1|10|7",
+   "S": "Arsenal|9|3|1|30;Man. City|8|2|3|26;Liverpool|7|4|2|25;Brighton|7|2|4|23;Bournemouth|6|4|3|22;Brentford|5|6|2|21;Leeds|5|5|3|20;Tottenham|5|4|4|19;Chelsea|6|1|6|19;Newcastle|5|4|4|19;Hull|4|6|3|18;Aston Villa|4|6|3|18;Everton|4|5|4|17;Coventry|5|0|8|15;Nott. Forest|3|4|6|13;Fulham|2|6|5|12;Ipswich|3|3|7|12;Sunderland|2|3|8|9;Man. United|1|5|7|8;Crystal Palace|2|1|10|7",
    "G": "Erling Haaland|Man. City|11;Alexander Isak|Liverpool|7;Thierno Barry|Everton|6;Marcus Tavernier|Bournemouth|6;Harvey Barnes|Newcastle|6;Nicolas Jackson|Aston Villa|6;Evanilson|Bournemouth|6;Oliver McBurnie|Hull|6"
   },
   "seriea": {
@@ -1082,13 +1082,6 @@
   },
   "champ": {
    "R": [
-    [
-     "Como",
-     "PAE AEK",
-     1,
-     0,
-     "mar 24 nov"
-    ],
     [
      "Sabah",
      "Barcelona",
