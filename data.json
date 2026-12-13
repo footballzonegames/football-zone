@@ -1,44 +1,9 @@
 {
- "updated": "2026-12-12T08:15+01:00",
- "label": "12 dic",
+ "updated": "2026-12-13T08:47+01:00",
+ "label": "13 dic",
  "leagues": {
   "laliga": {
    "R": [
-    [
-     "Racing",
-     "Deportivo",
-     1,
-     2,
-     "sáb 5 dic"
-    ],
-    [
-     "Rayo",
-     "Levante",
-     2,
-     1,
-     "sáb 5 dic"
-    ],
-    [
-     "Villarreal",
-     "R. Sociedad",
-     3,
-     1,
-     "sáb 5 dic"
-    ],
-    [
-     "Barcelona",
-     "Celta",
-     4,
-     1,
-     "sáb 5 dic"
-    ],
-    [
-     "Osasuna",
-     "Elche",
-     2,
-     0,
-     "dom 6 dic"
-    ],
     [
      "Athletic",
      "Real Madrid",
@@ -73,41 +38,44 @@
      0,
      5,
      "mié 9 dic"
-    ]
-   ],
-   "P": [
+    ],
+    [
+     "Elche",
+     "Sevilla",
+     0,
+     0,
+     "vie 11 dic"
+    ],
     [
      "Levante",
      "Alavés",
-     null,
-     null,
-     null,
-     "sáb 12 · 14:00"
+     3,
+     3,
+     "sáb 12 dic"
     ],
     [
      "Villarreal",
      "Rayo",
-     null,
-     null,
-     null,
-     "sáb 12 · 16:15"
+     2,
+     0,
+     "sáb 12 dic"
     ],
     [
      "Málaga",
      "Barcelona",
-     null,
-     null,
-     null,
-     "sáb 12 · 18:30"
+     0,
+     6,
+     "sáb 12 dic"
     ],
     [
      "Betis",
      "Racing",
-     null,
-     null,
-     null,
-     "sáb 12 · 21:00"
-    ],
+     1,
+     1,
+     "sáb 12 dic"
+    ]
+   ],
+   "P": [
     [
      "Atlético",
      "Valencia",
@@ -155,41 +123,45 @@
      null,
      null,
      "sáb 19 · 14:00"
+    ],
+    [
+     "Valencia",
+     "Espanyol",
+     null,
+     null,
+     null,
+     "sáb 19 · 16:15"
+    ],
+    [
+     "Osasuna",
+     "Villarreal",
+     null,
+     null,
+     null,
+     "sáb 19 · 18:30"
+    ],
+    [
+     "Barcelona",
+     "R. Sociedad",
+     null,
+     null,
+     null,
+     "sáb 19 · 21:00"
+    ],
+    [
+     "Rayo",
+     "Málaga",
+     null,
+     null,
+     null,
+     "dom 20 · 14:00"
     ]
    ],
-   "S": "Barcelona|15|0|1|45;Real Madrid|12|1|3|37;Atlético|11|1|4|34;Betis|9|3|3|30;Sevilla|7|5|4|26;Athletic|6|5|4|23;R. Sociedad|7|1|8|22;Villarreal|6|3|6|21;Alavés|5|5|5|20;Racing|6|2|7|20;Osasuna|5|4|6|19;Deportivo|4|6|5|18;Rayo|5|3|7|18;Espanyol|4|5|6|17;Valencia|4|4|7|16;Celta|2|7|6|13;Getafe|3|4|8|13;Levante|2|6|7|12;Elche|2|6|8|12;Málaga|0|5|10|5",
-   "G": "Raphinha|Barcelona|21;Kylian Mbappé|Real Madrid|14;Yassir Zabiri|Racing|12;Lamine Yamal|Barcelona|12;Ante Budimir|Osasuna|10;Roberto Fernández|Espanyol|8;Fermín López|Barcelona|8;Pierre-Emerick Aubameyang|Deportivo|7"
+   "S": "Barcelona|16|0|1|48;Real Madrid|12|1|3|37;Atlético|11|1|4|34;Betis|9|4|3|31;Sevilla|7|5|4|26;Villarreal|7|3|6|24;Athletic|6|5|4|23;R. Sociedad|7|1|8|22;Alavés|5|6|5|21;Racing|6|3|7|21;Osasuna|5|4|6|19;Deportivo|4|6|5|18;Rayo|5|3|8|18;Espanyol|4|5|6|17;Valencia|4|4|7|16;Celta|2|7|6|13;Levante|2|7|7|13;Getafe|3|4|8|13;Elche|2|6|8|12;Málaga|0|5|11|5",
+   "G": "Raphinha|Barcelona|22;Kylian Mbappé|Real Madrid|14;Yassir Zabiri|Racing|13;Lamine Yamal|Barcelona|12;Fermín López|Barcelona|10;Ante Budimir|Osasuna|10;Roberto Fernández|Espanyol|8;Pierre-Emerick Aubameyang|Deportivo|7"
   },
   "premier": {
    "R": [
-    [
-     "Chelsea",
-     "Liverpool",
-     3,
-     0,
-     "sáb 5 dic"
-    ],
-    [
-     "Leeds",
-     "Ipswich",
-     2,
-     1,
-     "sáb 5 dic"
-    ],
-    [
-     "Bournemouth",
-     "Hull",
-     0,
-     2,
-     "sáb 5 dic"
-    ],
-    [
-     "Aston Villa",
-     "Crystal Palace",
-     3,
-     3,
-     "sáb 5 dic"
-    ],
     [
      "Man. United",
      "Coventry",
@@ -231,41 +203,37 @@
      1,
      1,
      "dom 6 dic"
-    ]
-   ],
-   "P": [
+    ],
     [
      "Ipswich",
      "Newcastle",
-     null,
-     null,
-     null,
-     "sáb 12 · 16:00"
+     0,
+     3,
+     "sáb 12 dic"
     ],
     [
      "Liverpool",
      "Leeds",
-     null,
-     null,
-     null,
-     "sáb 12 · 16:00"
+     0,
+     0,
+     "sáb 12 dic"
     ],
     [
      "Fulham",
      "Brentford",
-     null,
-     null,
-     null,
-     "sáb 12 · 16:00"
+     0,
+     2,
+     "sáb 12 dic"
     ],
     [
      "Man. City",
      "Chelsea",
-     null,
-     null,
-     null,
-     "sáb 12 · 18:30"
-    ],
+     3,
+     3,
+     "sáb 12 dic"
+    ]
+   ],
+   "P": [
     [
      "Sunderland",
      "Nott. Forest",
@@ -313,41 +281,45 @@
      null,
      null,
      "lun 14 · 21:00"
+    ],
+    [
+     "Brentford",
+     "Newcastle",
+     null,
+     null,
+     null,
+     "sáb 19 · 13:30"
+    ],
+    [
+     "Leeds",
+     "Fulham",
+     null,
+     null,
+     null,
+     "sáb 19 · 16:00"
+    ],
+    [
+     "Man. City",
+     "Hull",
+     null,
+     null,
+     null,
+     "sáb 19 · 16:00"
+    ],
+    [
+     "Bournemouth",
+     "Coventry",
+     null,
+     null,
+     null,
+     "sáb 19 · 16:00"
     ]
    ],
-   "S": "Arsenal|9|4|1|31;Man. City|8|3|3|27;Liverpool|7|4|3|25;Brighton|7|3|4|24;Leeds|6|5|3|23;Brentford|5|7|2|22;Chelsea|7|1|6|22;Bournemouth|6|4|4|22;Hull|5|6|3|21;Tottenham|5|5|4|20;Aston Villa|4|7|3|19;Newcastle|5|4|5|19;Everton|4|6|4|18;Coventry|5|0|9|15;Nott. Forest|3|5|6|14;Fulham|2|7|5|13;Ipswich|3|3|8|12;Sunderland|3|3|8|12;Man. United|2|5|7|11;Crystal Palace|2|2|10|8",
-   "G": "Erling Haaland|Man. City|12;Thierno Barry|Everton|7;Alexander Isak|Liverpool|7;Dominic Calvert-Lewin|Leeds|7;Marcus Tavernier|Bournemouth|6;Harvey Barnes|Newcastle|6;Nicolas Jackson|Aston Villa|6;Evanilson|Bournemouth|6"
+   "S": "Arsenal|9|4|1|31;Man. City|8|4|3|28;Liverpool|7|5|3|26;Brentford|6|7|2|25;Brighton|7|3|4|24;Leeds|6|6|3|24;Chelsea|7|2|6|23;Bournemouth|6|4|4|22;Newcastle|6|4|5|22;Hull|5|6|3|21;Tottenham|5|5|4|20;Aston Villa|4|7|3|19;Everton|4|6|4|18;Coventry|5|0|9|15;Nott. Forest|3|5|6|14;Fulham|2|7|6|13;Sunderland|3|3|8|12;Ipswich|3|3|9|12;Man. United|2|5|7|11;Crystal Palace|2|2|10|8",
+   "G": "Erling Haaland|Man. City|13;Thierno Barry|Everton|7;Alexander Isak|Liverpool|7;Dominic Calvert-Lewin|Leeds|7;Marcus Tavernier|Bournemouth|6;Morgan Rogers|Chelsea|6;Harvey Barnes|Newcastle|6;Nicolas Jackson|Aston Villa|6"
   },
   "seriea": {
    "R": [
-    [
-     "Bologna",
-     "Roma",
-     1,
-     0,
-     "vie 4 dic"
-    ],
-    [
-     "Monza",
-     "Como",
-     2,
-     0,
-     "sáb 5 dic"
-    ],
-    [
-     "Frosinone",
-     "Inter",
-     4,
-     4,
-     "sáb 5 dic"
-    ],
-    [
-     "Napoli",
-     "Lecce",
-     0,
-     1,
-     "sáb 5 dic"
-    ],
     [
      "Genoa",
      "Torino",
@@ -389,33 +361,37 @@
      3,
      1,
      "lun 7 dic"
-    ]
-   ],
-   "P": [
+    ],
+    [
+     "Udinese",
+     "Frosinone",
+     2,
+     3,
+     "vie 11 dic"
+    ],
     [
      "Cagliari",
      "Venezia",
-     null,
-     null,
-     null,
-     "sáb 12 · 15:00"
+     0,
+     0,
+     "sáb 12 dic"
     ],
     [
      "Lecce",
      "Sassuolo",
-     null,
-     null,
-     null,
-     "sáb 12 · 18:00"
+     0,
+     1,
+     "sáb 12 dic"
     ],
     [
      "Como",
      "Bologna",
-     null,
-     null,
-     null,
-     "sáb 12 · 20:45"
-    ],
+     2,
+     1,
+     "sáb 12 dic"
+    ]
+   ],
+   "P": [
     [
      "Lazio",
      "Roma",
@@ -471,48 +447,37 @@
      null,
      null,
      "vie 18 · 18:30"
+    ],
+    [
+     "Lecce",
+     "Inter",
+     null,
+     null,
+     null,
+     "vie 18 · 20:45"
+    ],
+    [
+     "Sassuolo",
+     "Parma",
+     null,
+     null,
+     null,
+     "sáb 19 · 15:00"
+    ],
+    [
+     "Milan",
+     "Como",
+     null,
+     null,
+     null,
+     "sáb 19 · 18:00"
     ]
    ],
-   "S": "Lazio|11|3|0|36;Roma|10|3|1|33;Inter|10|3|1|33;Milan|10|3|1|33;Como|9|2|3|29;Frosinone|8|3|4|27;Juventus|7|3|4|24;Bologna|6|4|4|22;Napoli|5|4|5|19;Atalanta|5|4|5|19;Genoa|5|2|7|17;Cagliari|5|1|8|16;Torino|4|3|7|15;Monza|4|1|9|13;Lecce|4|1|9|13;Fiorentina|3|3|8|12;Venezia|3|1|10|10;Sassuolo|2|3|9|9;Udinese|2|3|10|9;Parma|2|2|10|8",
+   "S": "Lazio|11|3|0|36;Roma|10|3|1|33;Inter|10|3|1|33;Milan|10|3|1|33;Como|10|2|3|32;Frosinone|8|3|4|27;Juventus|7|3|4|24;Bologna|6|4|5|22;Napoli|5|4|5|19;Atalanta|5|4|5|19;Genoa|5|2|7|17;Cagliari|5|2|8|17;Torino|4|3|7|15;Monza|4|1|9|13;Lecce|4|1|10|13;Fiorentina|3|3|8|12;Sassuolo|3|3|9|12;Venezia|3|2|10|11;Udinese|2|3|10|9;Parma|2|2|10|8",
    "G": "Donyell Malen|Roma|13;Gustavo Varela|Monza|12;Nikola Krstović|Atalanta|9;Marcus Thuram-Ulien|Inter|9;Francesco Esposito|Inter|8;Antonio Raimondo|Frosinone|8;Anastasios Douvikas|Como|7;Alphadjo Cisse|Milan|6"
   },
   "bundes": {
    "R": [
-    [
-     "Bayern",
-     "Paderborn",
-     1,
-     0,
-     "vie 4 dic"
-    ],
-    [
-     "Union Berlín",
-     "Hamburgo",
-     1,
-     2,
-     "sáb 5 dic"
-    ],
-    [
-     "Leverkusen",
-     "Gladbach",
-     3,
-     1,
-     "sáb 5 dic"
-    ],
-    [
-     "Leipzig",
-     "Mainz",
-     1,
-     3,
-     "sáb 5 dic"
-    ],
-    [
-     "Friburgo",
-     "Hoffenheim",
-     1,
-     1,
-     "sáb 5 dic"
-    ],
     [
      "Augsburg",
      "Colonia",
@@ -540,49 +505,51 @@
      5,
      2,
      "dom 6 dic"
-    ]
-   ],
-   "P": [
+    ],
+    [
+     "Hamburgo",
+     "Schalke",
+     1,
+     3,
+     "vie 11 dic"
+    ],
     [
      "Paderborn",
      "Elversberg",
-     null,
-     null,
-     null,
-     "sáb 12 · 15:30"
+     1,
+     4,
+     "sáb 12 dic"
     ],
     [
      "Stuttgart",
      "Union Berlín",
-     null,
-     null,
-     null,
-     "sáb 12 · 15:30"
+     2,
+     1,
+     "sáb 12 dic"
     ],
     [
      "Dortmund",
      "Augsburg",
-     null,
-     null,
-     null,
-     "sáb 12 · 15:30"
+     4,
+     2,
+     "sáb 12 dic"
     ],
     [
      "Colonia",
      "Leipzig",
-     null,
-     null,
-     null,
-     "sáb 12 · 15:30"
+     4,
+     1,
+     "sáb 12 dic"
     ],
     [
      "Gladbach",
      "Frankfurt",
-     null,
-     null,
-     null,
-     "sáb 12 · 18:30"
-    ],
+     2,
+     2,
+     "sáb 12 dic"
+    ]
+   ],
+   "P": [
     [
      "Mainz",
      "Friburgo",
@@ -622,48 +589,53 @@
      null,
      null,
      "sáb 19 · 15:30"
+    ],
+    [
+     "Leverkusen",
+     "Frankfurt",
+     null,
+     null,
+     null,
+     "sáb 19 · 15:30"
+    ],
+    [
+     "Mainz",
+     "Colonia",
+     null,
+     null,
+     null,
+     "sáb 19 · 15:30"
+    ],
+    [
+     "Augsburg",
+     "Paderborn",
+     null,
+     null,
+     null,
+     "sáb 19 · 15:30"
+    ],
+    [
+     "Leipzig",
+     "Dortmund",
+     null,
+     null,
+     null,
+     "sáb 19 · 18:30"
+    ],
+    [
+     "Friburgo",
+     "Stuttgart",
+     null,
+     null,
+     null,
+     "dom 20 · 15:30"
     ]
    ],
-   "S": "Dortmund|8|3|1|27;Bayern|7|5|0|26;Leverkusen|8|1|3|25;Friburgo|7|3|2|24;Leipzig|7|1|4|22;Bremen|5|4|3|19;Frankfurt|5|4|3|19;Augsburg|5|3|4|18;Mainz|5|1|6|16;Elversberg|5|1|6|16;Hamburgo|5|1|7|16;Stuttgart|4|2|6|14;Colonia|3|4|5|13;Paderborn|3|4|5|13;Hoffenheim|4|1|7|13;Schalke|2|4|7|10;Union Berlín|1|4|7|7;Gladbach|1|2|9|5",
-   "G": "Patrik Schick|Leverkusen|13;Niclas Füllkrug|Bremen|11;Phillip Tietz|Mainz|8;Michael Olise|Bayern|7;Younes Ebnoutalib|Frankfurt|7;Michael Gregoritsch|Augsburg|7;Igor Matanovic|Friburgo|6;Jonathan Burkardt|Frankfurt|6"
+   "S": "Dortmund|9|3|1|30;Bayern|7|5|0|26;Leverkusen|8|1|3|25;Friburgo|7|3|2|24;Leipzig|7|1|5|22;Frankfurt|5|5|3|20;Bremen|5|4|3|19;Elversberg|6|1|6|19;Augsburg|5|3|5|18;Stuttgart|5|2|6|17;Colonia|4|4|5|16;Mainz|5|1|6|16;Hamburgo|5|1|7|16;Paderborn|3|4|6|13;Hoffenheim|4|1|7|13;Schalke|2|4|7|10;Union Berlín|1|4|8|7;Gladbach|1|3|9|6",
+   "G": "Patrik Schick|Leverkusen|13;Niclas Füllkrug|Bremen|11;Younes Ebnoutalib|Frankfurt|8;Phillip Tietz|Mainz|8;Michael Olise|Bayern|7;Michael Gregoritsch|Augsburg|7;Felix Kalu Nmecha|Dortmund|7;Said El Mala|Colonia|6"
   },
   "ligue1": {
    "R": [
-    [
-     "Toulouse",
-     "PSG",
-     0,
-     2,
-     "vie 4 dic"
-    ],
-    [
-     "Lille",
-     "Auxerre",
-     1,
-     1,
-     "sáb 5 dic"
-    ],
-    [
-     "Mónaco",
-     "Angers",
-     2,
-     1,
-     "sáb 5 dic"
-    ],
-    [
-     "Lens",
-     "Le Havre",
-     0,
-     1,
-     "sáb 5 dic"
-    ],
-    [
-     "Estrasburgo",
-     "Lorient",
-     0,
-     2,
-     "sáb 5 dic"
-    ],
     [
      "Paris FC",
      "Le Mans",
@@ -691,49 +663,51 @@
      1,
      0,
      "dom 6 dic"
-    ]
-   ],
-   "P": [
+    ],
+    [
+     "Auxerre",
+     "Toulouse",
+     1,
+     1,
+     "vie 11 dic"
+    ],
     [
      "PSG",
      "Paris FC",
-     null,
-     null,
-     null,
-     "sáb 12 · 17:15"
+     2,
+     0,
+     "sáb 12 dic"
     ],
     [
      "Niza",
      "Lens",
-     null,
-     null,
-     null,
-     "sáb 12 · 20:45"
+     1,
+     2,
+     "sáb 12 dic"
     ],
     [
      "Angers",
      "Estrasburgo",
-     null,
-     null,
-     null,
-     "sáb 12 · 20:45"
+     1,
+     0,
+     "sáb 12 dic"
     ],
     [
      "Brest",
      "Troyes",
-     null,
-     null,
-     null,
-     "sáb 12 · 20:45"
+     0,
+     1,
+     "sáb 12 dic"
     ],
     [
      "Le Havre",
      "Le Mans",
-     null,
-     null,
-     null,
-     "sáb 12 · 20:45"
-    ],
+     2,
+     0,
+     "sáb 12 dic"
+    ]
+   ],
+   "P": [
     [
      "Lorient",
      "Lille",
@@ -759,32 +733,11 @@
      "dom 13 · 20:45"
     ]
    ],
-   "S": "PSG|10|2|1|32;Marsella|8|0|5|24;Paris FC|7|3|3|24;Lyon|7|2|4|23;Mónaco|6|5|2|23;Lille|6|4|3|22;Brest|6|3|4|21;Niza|6|2|5|20;Stade Rennais|6|2|5|20;Lorient|5|4|4|19;Toulouse|4|6|4|18;Lens|5|2|6|17;Le Mans|3|6|4|15;Estrasburgo|4|1|8|13;Auxerre|3|4|7|13;Troyes|3|2|8|11;Angers|2|2|9|8;Le Havre|1|2|10|5",
-   "G": "Esteban Lepaul|Stade Rennais|11;Amine Gouiri|Marsella|9;Lassine Sinayoko|Paris FC|9;Sepe Elye Wahi|Niza|9;Cameron Archer|Auxerre|7;Louis Mafouta|Le Mans|6;Ferrán Torres|PSG|6;Ludovic Ajorque|Brest|6"
+   "S": "PSG|11|2|1|35;Marsella|8|0|5|24;Paris FC|7|3|4|24;Lyon|7|2|4|23;Mónaco|6|5|2|23;Lille|6|4|3|22;Brest|6|3|5|21;Lens|6|2|6|20;Niza|6|2|6|20;Stade Rennais|6|2|5|20;Lorient|5|4|4|19;Toulouse|4|6|4|18;Le Mans|3|6|5|15;Troyes|4|2|8|14;Estrasburgo|4|1|9|13;Auxerre|3|4|7|13;Angers|3|2|9|11;Le Havre|2|2|10|8",
+   "G": "Esteban Lepaul|Stade Rennais|11;Amine Gouiri|Marsella|9;Lassine Sinayoko|Paris FC|9;Sepe Elye Wahi|Niza|9;Cameron Archer|Auxerre|7;Louis Mafouta|Le Mans|6;Ferrán Torres|PSG|6;Amine El Ouazzani|Angers|6"
   },
   "portugal": {
    "R": [
-    [
-     "Sporting CP",
-     "Marítimo",
-     3,
-     2,
-     "vie 4 dic"
-    ],
-    [
-     "Nacional",
-     "Benfica",
-     0,
-     4,
-     "sáb 5 dic"
-    ],
-    [
-     "Santa Clara",
-     "FC Porto",
-     2,
-     2,
-     "sáb 5 dic"
-    ],
     [
      "Braga",
      "Arouca",
@@ -826,33 +779,37 @@
      4,
      2,
      "lun 7 dic"
-    ]
-   ],
-   "P": [
+    ],
+    [
+     "Académico Viseu",
+     "Arouca",
+     1,
+     1,
+     "vie 11 dic"
+    ],
     [
      "Estoril Praia",
      "Santa Clara",
-     null,
-     null,
-     null,
-     "sáb 12 · 16:30"
+     2,
+     0,
+     "sáb 12 dic"
     ],
     [
      "Marítimo",
      "Rio Ave",
-     null,
-     null,
-     null,
-     "sáb 12 · 19:00"
+     1,
+     2,
+     "sáb 12 dic"
     ],
     [
      "Gil Vicente",
      "Sporting CP",
-     null,
-     null,
-     null,
-     "sáb 12 · 21:30"
-    ],
+     0,
+     4,
+     "sáb 12 dic"
+    ]
+   ],
+   "P": [
     [
      "Casa Pia",
      "Nacional",
@@ -908,20 +865,37 @@
      null,
      null,
      "sáb 19 · 21:30"
+    ],
+    [
+     "Nacional",
+     "Moreirense",
+     null,
+     null,
+     null,
+     "dom 20 · 16:30"
+    ],
+    [
+     "Estrela Amadora",
+     "Marítimo",
+     null,
+     null,
+     null,
+     "dom 20 · 19:00"
+    ],
+    [
+     "Santa Clara",
+     "Vitória SC",
+     null,
+     null,
+     null,
+     "dom 20 · 21:30"
     ]
    ],
-   "S": "FC Porto|12|1|0|37;Benfica|11|1|1|34;Sporting CP|8|3|2|27;Santa Clara|7|4|2|25;Arouca|6|4|4|22;Gil Vicente|6|3|4|21;Braga|6|3|4|21;Académico Viseu|6|3|5|21;Alverca|5|3|5|18;Famalicão|4|4|5|16;Estrela Amadora|3|5|5|14;Moreirense|4|2|7|14;Nacional|4|1|8|13;Vitória SC|2|5|6|11;Casa Pia|2|4|7|10;Rio Ave|2|3|8|9;Marítimo|2|2|8|8;Estoril Praia|0|3|9|3",
-   "G": "Vangelis Pavlidis|Benfica|16;Luis Suárez|Sporting CP|9;Gianluca Prestianni|Benfica|8;Georgios Koutsias|Famalicão|7;Barbero|Arouca|7;Gabriel Veiga|FC Porto|7;Borja Sainz|FC Porto|7;Leandro Antonetti|Estrela Amadora|5"
+   "S": "FC Porto|12|1|0|37;Benfica|11|1|1|34;Sporting CP|9|3|2|30;Santa Clara|7|4|3|25;Arouca|6|4|4|22;Braga|6|3|4|21;Gil Vicente|6|3|5|21;Académico Viseu|6|3|5|21;Alverca|5|3|5|18;Famalicão|4|4|5|16;Estrela Amadora|3|5|5|14;Moreirense|4|2|7|14;Nacional|4|1|8|13;Rio Ave|3|3|8|12;Vitória SC|2|5|6|11;Casa Pia|2|4|7|10;Marítimo|2|2|9|8;Estoril Praia|1|3|9|6",
+   "G": "Vangelis Pavlidis|Benfica|16;Luis Suárez|Sporting CP|9;Gianluca Prestianni|Benfica|8;Georgios Koutsias|Famalicão|7;Barbero|Arouca|7;Gabriel Veiga|FC Porto|7;Borja Sainz|FC Porto|7;Rodrigo Zalazar|Sporting CP|5"
   },
   "ered": {
    "R": [
-    [
-     "Telstar",
-     "Groningen",
-     1,
-     1,
-     "vie 4 dic"
-    ],
     [
      "Willem II",
      "Feyenoord",
@@ -970,33 +944,30 @@
      3,
      2,
      "dom 6 dic"
-    ]
-   ],
-   "P": [
+    ],
     [
      "Utrecht",
      "Fortuna Sittard",
-     null,
-     null,
-     null,
-     "sáb 12 · 16:30"
+     1,
+     0,
+     "sáb 12 dic"
     ],
     [
      "Heerenveen",
      "Go Ahead Eagles",
-     null,
-     null,
-     null,
-     "sáb 12 · 18:45"
+     3,
+     0,
+     "sáb 12 dic"
     ],
     [
      "Zwolle",
      "Excelsior",
-     null,
-     null,
-     null,
-     "sáb 12 · 21:00"
-    ],
+     0,
+     2,
+     "sáb 12 dic"
+    ]
+   ],
+   "P": [
     [
      "PSV",
      "Telstar",
@@ -1052,9 +1023,33 @@
      null,
      null,
      "sáb 19 · 16:30"
+    ],
+    [
+     "Fortuna Sittard",
+     "Sparta Rotterdam",
+     null,
+     null,
+     null,
+     "sáb 19 · 18:45"
+    ],
+    [
+     "Utrecht",
+     "Heerenveen",
+     null,
+     null,
+     null,
+     "sáb 19 · 21:00"
+    ],
+    [
+     "NEC",
+     "ADO Den Haag",
+     null,
+     null,
+     null,
+     "dom 20 · 12:15"
     ]
    ],
-   "S": "PSV|11|2|2|35;Ajax|9|5|1|32;Twente|9|3|3|30;Heerenveen|9|3|3|30;AZ|8|3|4|27;Feyenoord|7|5|3|26;Fortuna Sittard|6|6|3|24;Go Ahead Eagles|5|5|5|20;Cambuur|5|4|6|19;Groningen|4|5|6|17;NEC|4|5|6|17;Zwolle|4|5|6|17;Excelsior|5|2|7|17;Utrecht|4|3|8|15;Sparta Rotterdam|3|4|8|13;Telstar|2|5|8|11;ADO Den Haag|2|3|9|9;Willem II|1|4|10|7",
+   "S": "PSV|11|2|2|35;Heerenveen|10|3|3|33;Ajax|9|5|1|32;Twente|9|3|3|30;AZ|8|3|4|27;Feyenoord|7|5|3|26;Fortuna Sittard|6|6|4|24;Excelsior|6|2|7|20;Go Ahead Eagles|5|5|6|20;Cambuur|5|4|6|19;Utrecht|5|3|8|18;Groningen|4|5|6|17;NEC|4|5|6|17;Zwolle|4|5|7|17;Sparta Rotterdam|3|4|8|13;Telstar|2|5|8|11;ADO Den Haag|2|3|9|9;Willem II|1|4|10|7",
    "G": "Brynjolfur Darri Willumsson|Groningen|10;Thom van Bergen|Groningen|10;Sven Mijnans|PSV|10;Søren Tengstedt|Go Ahead Eagles|9;Milan Zonneveld|Sparta Rotterdam|9;Toluwalas Arokodare|Ajax|9;Wout Weghorst|Twente|9;Julian Brandt|Ajax|8"
   },
   "champ": {
