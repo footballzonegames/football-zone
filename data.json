@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T08:58+01:00",
- "label": "14 dic",
+ "updated": "2026-12-15T08:38+01:00",
+ "label": "15 dic",
  "leagues": {
   "laliga": {
    "R": [
@@ -77,14 +77,6 @@
    ],
    "P": [
     [
-     "Espanyol",
-     "Celta",
-     null,
-     null,
-     null,
-     "lun 14 · 21:00"
-    ],
-    [
      "Sevilla",
      "Racing",
      null,
@@ -155,9 +147,17 @@
      null,
      null,
      "dom 20 · 21:00"
+    ],
+    [
+     "Athletic",
+     "Betis",
+     null,
+     null,
+     null,
+     "lun 21 · 21:00"
     ]
    ],
-   "S": "Barcelona|16|0|1|48;Real Madrid|13|1|3|40;Atlético|11|2|4|35;Betis|9|4|3|31;Sevilla|7|5|4|26;R. Sociedad|8|1|8|25;Athletic|6|6|4|24;Villarreal|7|3|6|24;Alavés|5|6|5|21;Racing|6|3|7|21;Deportivo|4|7|5|19;Osasuna|5|4|7|19;Rayo|5|3|8|18;Espanyol|4|5|6|17;Valencia|4|5|7|17;Celta|2|7|6|13;Levante|2|7|7|13;Getafe|3|4|9|13;Elche|2|6|8|12;Málaga|0|5|11|5",
+   "S": "Barcelona|16|0|1|48;Real Madrid|13|1|3|40;Atlético|11|2|4|35;Betis|9|4|3|31;Sevilla|7|5|4|26;R. Sociedad|8|1|8|25;Athletic|6|6|4|24;Villarreal|7|3|6|24;Alavés|5|6|5|21;Racing|6|3|7|21;Deportivo|4|7|5|19;Osasuna|5|4|7|19;Espanyol|4|6|6|18;Rayo|5|3|8|18;Valencia|4|5|7|17;Celta|2|8|6|14;Levante|2|7|7|13;Getafe|3|4|9|13;Elche|2|6|8|12;Málaga|0|5|11|5",
    "G": "Raphinha|Barcelona|22;Kylian Mbappé|Real Madrid|15;Yassir Zabiri|Racing|13;Lamine Yamal|Barcelona|12;Fermín López|Barcelona|10;Ante Budimir|Osasuna|10;Roberto Fernández|Espanyol|8;Alejandro Grimaldo|Atlético|8"
   },
   "premier": {
@@ -235,14 +235,6 @@
    ],
    "P": [
     [
-     "Hull",
-     "Tottenham",
-     null,
-     null,
-     null,
-     "lun 14 · 21:00"
-    ],
-    [
      "Brentford",
      "Newcastle",
      null,
@@ -313,10 +305,18 @@
      null,
      null,
      "dom 20 · 17:30"
+    ],
+    [
+     "Chelsea",
+     "Aston Villa",
+     null,
+     null,
+     null,
+     "lun 21 · 21:00"
     ]
    ],
-   "S": "Arsenal|10|4|1|34;Man. City|8|4|3|28;Brighton|8|3|4|27;Liverpool|7|5|3|26;Brentford|6|7|2|25;Leeds|6|6|3|24;Chelsea|7|2|6|23;Aston Villa|5|7|3|22;Newcastle|6|4|5|22;Bournemouth|6|4|5|22;Hull|5|6|3|21;Tottenham|5|5|4|20;Everton|4|6|5|18;Nott. Forest|3|6|6|15;Coventry|5|0|10|15;Fulham|2|7|6|13;Sunderland|3|4|8|13;Ipswich|3|3|9|12;Man. United|2|5|8|11;Crystal Palace|3|2|10|11",
-   "G": "Erling Haaland|Man. City|13;Nicolas Jackson|Aston Villa|9;Thierno Barry|Everton|7;Alexander Isak|Liverpool|7;Dominic Calvert-Lewin|Leeds|7;Marcus Tavernier|Bournemouth|6;Morgan Rogers|Chelsea|6;Harvey Barnes|Newcastle|6"
+   "S": "Arsenal|10|4|1|34;Man. City|8|4|3|28;Brighton|8|3|4|27;Liverpool|7|5|3|26;Brentford|6|7|2|25;Hull|6|6|3|24;Leeds|6|6|3|24;Chelsea|7|2|6|23;Aston Villa|5|7|3|22;Newcastle|6|4|5|22;Bournemouth|6|4|5|22;Tottenham|5|5|5|20;Everton|4|6|5|18;Nott. Forest|3|6|6|15;Coventry|5|0|10|15;Fulham|2|7|6|13;Sunderland|3|4|8|13;Ipswich|3|3|9|12;Man. United|2|5|8|11;Crystal Palace|3|2|10|11",
+   "G": "Erling Haaland|Man. City|13;Nicolas Jackson|Aston Villa|9;Thierno Barry|Everton|7;Alexander Isak|Liverpool|7;Dominic Calvert-Lewin|Leeds|7;Oliver McBurnie|Hull|7;Marcus Tavernier|Bournemouth|6;Morgan Rogers|Chelsea|6"
   },
   "seriea": {
    "R": [
@@ -393,22 +393,6 @@
    ],
    "P": [
     [
-     "Atalanta",
-     "Genoa",
-     null,
-     null,
-     null,
-     "lun 14 · 18:30"
-    ],
-    [
-     "Juventus",
-     "Monza",
-     null,
-     null,
-     null,
-     "lun 14 · 20:45"
-    ],
-    [
      "Frosinone",
      "Lazio",
      null,
@@ -471,10 +455,26 @@
      null,
      null,
      "dom 20 · 15:00"
+    ],
+    [
+     "Genoa",
+     "Udinese",
+     null,
+     null,
+     null,
+     "dom 20 · 18:00"
+    ],
+    [
+     "Atalanta",
+     "Napoli",
+     null,
+     null,
+     null,
+     "dom 20 · 20:45"
     ]
    ],
-   "S": "Lazio|12|3|0|39;Inter|10|4|1|34;Milan|10|4|1|34;Roma|10|3|2|33;Como|10|2|3|32;Frosinone|8|3|4|27;Juventus|7|3|4|24;Bologna|6|4|5|22;Napoli|5|5|5|20;Atalanta|5|4|5|19;Genoa|5|2|7|17;Cagliari|5|2|8|17;Torino|4|4|7|16;Monza|4|1|9|13;Lecce|4|1|10|13;Fiorentina|3|3|9|12;Sassuolo|3|3|9|12;Parma|3|2|10|11;Venezia|3|2|10|11;Udinese|2|3|10|9",
-   "G": "Donyell Malen|Roma|14;Gustavo Varela|Monza|12;Nikola Krstović|Atalanta|9;Marcus Thuram-Ulien|Inter|9;Francesco Esposito|Inter|8;Antonio Raimondo|Frosinone|8;Anastasios Douvikas|Como|7;Lautaro Martínez|Inter|7"
+   "S": "Lazio|12|3|0|39;Inter|10|4|1|34;Milan|10|4|1|34;Roma|10|3|2|33;Como|10|2|3|32;Frosinone|8|3|4|27;Juventus|7|3|5|24;Bologna|6|4|5|22;Atalanta|6|4|5|22;Napoli|5|5|5|20;Genoa|5|2|8|17;Cagliari|5|2|8|17;Torino|4|4|7|16;Monza|5|1|9|16;Lecce|4|1|10|13;Fiorentina|3|3|9|12;Sassuolo|3|3|9|12;Parma|3|2|10|11;Venezia|3|2|10|11;Udinese|2|3|10|9",
+   "G": "Donyell Malen|Roma|14;Gustavo Varela|Monza|12;Nikola Krstović|Atalanta|10;Marcus Thuram-Ulien|Inter|9;Francesco Esposito|Inter|8;Antonio Raimondo|Frosinone|8;Anastasios Douvikas|Como|7;Lautaro Martínez|Inter|7"
   },
   "bundes": {
    "R": [
@@ -778,14 +778,6 @@
    ],
    "P": [
     [
-     "Benfica",
-     "Braga",
-     null,
-     null,
-     null,
-     "lun 14 · 21:15"
-    ],
-    [
      "Alverca",
      "Gil Vicente",
      null,
@@ -858,8 +850,8 @@
      "mar 22 · 21:45"
     ]
    ],
-   "S": "FC Porto|13|1|0|40;Benfica|11|1|1|34;Sporting CP|9|3|2|30;Santa Clara|7|4|3|25;Arouca|6|4|4|22;Braga|6|3|4|21;Gil Vicente|6|3|5|21;Académico Viseu|6|3|5|21;Alverca|5|3|6|18;Famalicão|4|5|5|17;Nacional|5|1|8|16;Moreirense|4|3|7|15;Vitória SC|3|5|6|14;Estrela Amadora|3|5|6|14;Rio Ave|3|3|8|12;Casa Pia|2|4|8|10;Marítimo|2|2|9|8;Estoril Praia|1|3|9|6",
-   "G": "Vangelis Pavlidis|Benfica|16;Luis Suárez|Sporting CP|9;Georgios Koutsias|Famalicão|8;Gianluca Prestianni|Benfica|8;Barbero|Arouca|7;Gabriel Veiga|FC Porto|7;Borja Sainz|FC Porto|7;Dawda Camara|Alverca|6"
+   "S": "FC Porto|13|1|0|40;Benfica|12|1|1|37;Sporting CP|9|3|2|30;Santa Clara|7|4|3|25;Arouca|6|4|4|22;Braga|6|3|5|21;Gil Vicente|6|3|5|21;Académico Viseu|6|3|5|21;Alverca|5|3|6|18;Famalicão|4|5|5|17;Nacional|5|1|8|16;Moreirense|4|3|7|15;Vitória SC|3|5|6|14;Estrela Amadora|3|5|6|14;Rio Ave|3|3|8|12;Casa Pia|2|4|8|10;Marítimo|2|2|9|8;Estoril Praia|1|3|9|6",
+   "G": "Vangelis Pavlidis|Benfica|16;Luis Suárez|Sporting CP|9;Georgios Koutsias|Famalicão|8;Gianluca Prestianni|Benfica|8;Barbero|Arouca|7;Gabriel Veiga|FC Porto|7;Borja Sainz|FC Porto|7;Pau Victor Delgado|Braga|6"
   },
   "ered": {
    "R": [
