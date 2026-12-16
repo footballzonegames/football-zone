@@ -1,16 +1,9 @@
 {
- "updated": "2026-12-15T08:38+01:00",
- "label": "15 dic",
+ "updated": "2026-12-16T07:41+01:00",
+ "label": "16 dic",
  "leagues": {
   "laliga": {
    "R": [
-    [
-     "Rayo",
-     "Athletic",
-     0,
-     5,
-     "mié 9 dic"
-    ],
     [
      "Elche",
      "Sevilla",
@@ -73,6 +66,13 @@
      5,
      0,
      "dom 13 dic"
+    ],
+    [
+     "Espanyol",
+     "Celta",
+     1,
+     1,
+     "lun 14 dic"
     ]
    ],
    "P": [
@@ -163,13 +163,6 @@
   "premier": {
    "R": [
     [
-     "Tottenham",
-     "Arsenal",
-     1,
-     1,
-     "dom 6 dic"
-    ],
-    [
      "Ipswich",
      "Newcastle",
      0,
@@ -231,6 +224,13 @@
      2,
      1,
      "dom 13 dic"
+    ],
+    [
+     "Hull",
+     "Tottenham",
+     2,
+     0,
+     "lun 14 dic"
     ]
    ],
    "P": [
@@ -321,20 +321,6 @@
   "seriea": {
    "R": [
     [
-     "Venezia",
-     "Sassuolo",
-     2,
-     1,
-     "lun 7 dic"
-    ],
-    [
-     "Fiorentina",
-     "Cagliari",
-     3,
-     1,
-     "lun 7 dic"
-    ],
-    [
      "Udinese",
      "Frosinone",
      2,
@@ -389,6 +375,20 @@
      1,
      1,
      "dom 13 dic"
+    ],
+    [
+     "Atalanta",
+     "Genoa",
+     3,
+     0,
+     "lun 14 dic"
+    ],
+    [
+     "Juventus",
+     "Monza",
+     1,
+     2,
+     "lun 14 dic"
     ]
    ],
    "P": [
@@ -478,13 +478,6 @@
   },
   "bundes": {
    "R": [
-    [
-     "Elversberg",
-     "Stuttgart",
-     5,
-     2,
-     "dom 6 dic"
-    ],
     [
      "Hamburgo",
      "Schalke",
@@ -629,13 +622,6 @@
   "ligue1": {
    "R": [
     [
-     "Marsella",
-     "Niza",
-     1,
-     0,
-     "dom 6 dic"
-    ],
-    [
      "Auxerre",
      "Toulouse",
      1,
@@ -706,13 +692,6 @@
   "portugal": {
    "R": [
     [
-     "Famalicão",
-     "Académico Viseu",
-     3,
-     1,
-     "dom 6 dic"
-    ],
-    [
      "Alverca",
      "Moreirense",
      4,
@@ -774,6 +753,13 @@
      3,
      2,
      "dom 13 dic"
+    ],
+    [
+     "Benfica",
+     "Braga",
+     3,
+     2,
+     "lun 14 dic"
     ]
    ],
    "P": [
@@ -855,20 +841,6 @@
   },
   "ered": {
    "R": [
-    [
-     "Ajax",
-     "Utrecht",
-     4,
-     0,
-     "dom 6 dic"
-    ],
-    [
-     "Go Ahead Eagles",
-     "Twente",
-     3,
-     2,
-     "dom 6 dic"
-    ],
     [
      "Utrecht",
      "Fortuna Sittard",
