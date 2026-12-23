@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T07:48+01:00",
- "label": "22 dic",
+ "updated": "2026-12-23T14:02+01:00",
+ "label": "23 dic",
  "leagues": {
   "laliga": {
    "R": [
@@ -317,13 +317,6 @@
   "bundes": {
    "R": [
     [
-     "Bremen",
-     "Leverkusen",
-     0,
-     3,
-     "dom 13 dic"
-    ],
-    [
      "Bayern",
      "Bremen",
      2,
@@ -392,49 +385,13 @@
    "G": "Patrik Schick|Leverkusen|14;Niclas Füllkrug|Bremen|11;Phillip Tietz|Mainz|9;Younes Ebnoutalib|Frankfurt|8;Igor Matanovic|Friburgo|8;Michael Gregoritsch|Augsburg|8;Christopher Nkunku|Leipzig|8;Michael Olise|Bayern|7"
   },
   "ligue1": {
-   "R": [
-    [
-     "Lorient",
-     "Lille",
-     2,
-     0,
-     "dom 13 dic"
-    ],
-    [
-     "Stade Rennais",
-     "Mónaco",
-     4,
-     2,
-     "dom 13 dic"
-    ],
-    [
-     "Lyon",
-     "Marsella",
-     1,
-     2,
-     "dom 13 dic"
-    ]
-   ],
+   "R": [],
    "P": [],
    "S": "PSG|11|2|1|35;Marsella|9|0|5|27;Paris FC|7|3|4|24;Lyon|7|2|5|23;Mónaco|6|5|3|23;Stade Rennais|7|2|5|23;Lille|6|4|4|22;Lorient|6|4|4|22;Brest|6|3|5|21;Lens|6|2|6|20;Niza|6|2|6|20;Toulouse|4|6|4|18;Le Mans|3|6|5|15;Troyes|4|2|8|14;Estrasburgo|4|1|9|13;Auxerre|3|4|7|13;Angers|3|2|9|11;Le Havre|2|2|10|8",
    "G": "Esteban Lepaul|Stade Rennais|12;Amine Gouiri|Marsella|11;Lassine Sinayoko|Paris FC|9;Sepe Elye Wahi|Niza|9;Cameron Archer|Auxerre|7;Boulaye Dia|Stade Rennais|7;Louis Mafouta|Le Mans|6;Ferrán Torres|PSG|6"
   },
   "portugal": {
    "R": [
-    [
-     "Vitória SC",
-     "Alverca",
-     2,
-     1,
-     "dom 13 dic"
-    ],
-    [
-     "FC Porto",
-     "Estrela Amadora",
-     3,
-     2,
-     "dom 13 dic"
-    ],
     [
      "Benfica",
      "Braga",
@@ -490,25 +447,23 @@
      3,
      4,
      "lun 21 dic"
-    ]
-   ],
-   "P": [
+    ],
     [
      "Braga",
      "Académico Viseu",
-     null,
-     null,
-     null,
-     "mar 22 · 19:45"
+     3,
+     2,
+     "mar 22 dic"
     ],
     [
      "Sporting CP",
      "Estoril Praia",
-     null,
-     null,
-     null,
-     "mar 22 · 21:45"
-    ],
+     3,
+     1,
+     "mar 22 dic"
+    ]
+   ],
+   "P": [
     [
      "Santa Clara",
      "Estrela Amadora",
@@ -566,18 +521,11 @@
      "mié 30 · 21:15"
     ]
    ],
-   "S": "FC Porto|14|1|0|43;Benfica|13|1|1|40;Sporting CP|9|3|2|30;Santa Clara|7|5|3|26;Gil Vicente|7|3|5|24;Arouca|6|5|4|23;Braga|6|3|5|21;Académico Viseu|6|3|5|21;Alverca|5|3|7|18;Famalicão|4|5|6|17;Nacional|5|2|8|17;Moreirense|4|4|7|16;Vitória SC|3|6|6|15;Estrela Amadora|3|6|6|15;Rio Ave|3|3|9|12;Casa Pia|2|5|8|11;Marítimo|2|3|9|9;Estoril Praia|1|3|9|6",
-   "G": "Vangelis Pavlidis|Benfica|18;Luis Suárez|Sporting CP|9;Georgios Koutsias|Famalicão|8;Barbero|Arouca|8;Gianluca Prestianni|Benfica|8;Borja Sainz|FC Porto|8;Gabriel Veiga|FC Porto|7;Leandro Antonetti|Estrela Amadora|6"
+   "S": "FC Porto|14|1|0|43;Benfica|13|1|1|40;Sporting CP|10|3|2|33;Santa Clara|7|5|3|26;Braga|7|3|5|24;Gil Vicente|7|3|5|24;Arouca|6|5|4|23;Académico Viseu|6|3|6|21;Alverca|5|3|7|18;Famalicão|4|5|6|17;Nacional|5|2|8|17;Moreirense|4|4|7|16;Vitória SC|3|6|6|15;Estrela Amadora|3|6|6|15;Rio Ave|3|3|9|12;Casa Pia|2|5|8|11;Marítimo|2|3|9|9;Estoril Praia|1|3|10|6",
+   "G": "Vangelis Pavlidis|Benfica|18;Luis Suárez|Sporting CP|9;Georgios Koutsias|Famalicão|8;Barbero|Arouca|8;Gianluca Prestianni|Benfica|8;Borja Sainz|FC Porto|8;Gabriel Veiga|FC Porto|7;Pau Victor Delgado|Braga|7"
   },
   "ered": {
    "R": [
-    [
-     "Ajax",
-     "Cambuur",
-     2,
-     1,
-     "dom 13 dic"
-    ],
     [
      "Telstar",
      "Willem II",
