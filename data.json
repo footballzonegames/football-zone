@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T14:02+01:00",
- "label": "23 dic",
+ "updated": "2026-12-24T14:08+01:00",
+ "label": "24 dic",
  "leagues": {
   "laliga": {
    "R": [
@@ -75,7 +75,40 @@
      "lun 21 dic"
     ]
    ],
-   "P": [],
+   "P": [
+    [
+     "Rayo",
+     "Atlético",
+     null,
+     null,
+     null,
+     "sáb 2 · 14:00"
+    ],
+    [
+     "Levante",
+     "Valencia",
+     null,
+     null,
+     null,
+     "sáb 2 · 16:15"
+    ],
+    [
+     "R. Sociedad",
+     "Osasuna",
+     null,
+     null,
+     null,
+     "sáb 2 · 18:30"
+    ],
+    [
+     "Espanyol",
+     "Barcelona",
+     null,
+     null,
+     null,
+     "sáb 2 · 21:00"
+    ]
+   ],
    "S": "Barcelona|17|0|1|51;Real Madrid|14|1|3|43;Atlético|12|2|4|38;Betis|9|4|4|31;Sevilla|8|5|4|29;Athletic|7|6|4|27;Villarreal|8|3|6|27;R. Sociedad|8|1|9|25;Alavés|6|6|5|24;Espanyol|5|6|6|21;Rayo|6|3|8|21;Racing|6|3|8|21;Deportivo|4|7|6|19;Osasuna|5|4|8|19;Valencia|4|5|8|17;Getafe|4|4|9|16;Celta|2|8|7|14;Levante|2|7|8|13;Elche|2|6|9|12;Málaga|0|5|12|5",
    "G": "Raphinha|Barcelona|24;Kylian Mbappé|Real Madrid|17;Yassir Zabiri|Racing|13;Lamine Yamal|Barcelona|12;Fermín López|Barcelona|10;Ante Budimir|Osasuna|10;Roberto Fernández|Espanyol|9;Adrián|Málaga|9"
   },
@@ -310,7 +343,48 @@
      "dom 20 dic"
     ]
    ],
-   "P": [],
+   "P": [
+    [
+     "Cagliari",
+     "Genoa",
+     null,
+     null,
+     null,
+     "sáb 2 · 12:30"
+    ],
+    [
+     "Torino",
+     "Venezia",
+     null,
+     null,
+     null,
+     "sáb 2 · 15:00"
+    ],
+    [
+     "Fiorentina",
+     "Lazio",
+     null,
+     null,
+     null,
+     "sáb 2 · 15:00"
+    ],
+    [
+     "Roma",
+     "Frosinone",
+     null,
+     null,
+     null,
+     "sáb 2 · 18:00"
+    ],
+    [
+     "Monza",
+     "Milan",
+     null,
+     null,
+     null,
+     "sáb 2 · 20:45"
+    ]
+   ],
    "S": "Lazio|13|3|0|42;Inter|11|4|1|37;Milan|10|5|1|35;Roma|10|3|3|33;Como|10|3|3|33;Juventus|8|3|5|27;Frosinone|8|3|5|27;Bologna|7|4|5|25;Atalanta|6|5|5|23;Napoli|5|6|5|21;Torino|5|4|7|19;Monza|6|1|9|19;Cagliari|5|2|9|17;Genoa|5|2|9|17;Sassuolo|4|3|9|15;Lecce|4|1|11|13;Fiorentina|3|3|10|12;Udinese|3|3|10|12;Venezia|3|2|11|11;Parma|3|2|11|11",
    "G": "Donyell Malen|Roma|14;Gustavo Varela|Monza|13;Nikola Krstović|Atalanta|11;Marcus Thuram-Ulien|Inter|10;Francesco Esposito|Inter|9;Antonio Raimondo|Frosinone|9;Anastasios Douvikas|Como|7;Mateo Pellegrino|Fiorentina|7"
   },
@@ -386,19 +460,53 @@
   },
   "ligue1": {
    "R": [],
-   "P": [],
+   "P": [
+    [
+     "Brest",
+     "Marsella",
+     null,
+     null,
+     null,
+     "sáb 2 · 17:00"
+    ],
+    [
+     "Troyes",
+     "Stade Rennais",
+     null,
+     null,
+     null,
+     "sáb 2 · 21:00"
+    ],
+    [
+     "Toulouse",
+     "Angers",
+     null,
+     null,
+     null,
+     "sáb 2 · 21:00"
+    ],
+    [
+     "Mónaco",
+     "Niza",
+     null,
+     null,
+     null,
+     "sáb 2 · 21:00"
+    ],
+    [
+     "Lorient",
+     "Auxerre",
+     null,
+     null,
+     null,
+     "sáb 2 · 21:00"
+    ]
+   ],
    "S": "PSG|11|2|1|35;Marsella|9|0|5|27;Paris FC|7|3|4|24;Lyon|7|2|5|23;Mónaco|6|5|3|23;Stade Rennais|7|2|5|23;Lille|6|4|4|22;Lorient|6|4|4|22;Brest|6|3|5|21;Lens|6|2|6|20;Niza|6|2|6|20;Toulouse|4|6|4|18;Le Mans|3|6|5|15;Troyes|4|2|8|14;Estrasburgo|4|1|9|13;Auxerre|3|4|7|13;Angers|3|2|9|11;Le Havre|2|2|10|8",
    "G": "Esteban Lepaul|Stade Rennais|12;Amine Gouiri|Marsella|11;Lassine Sinayoko|Paris FC|9;Sepe Elye Wahi|Niza|9;Cameron Archer|Auxerre|7;Boulaye Dia|Stade Rennais|7;Louis Mafouta|Le Mans|6;Ferrán Torres|PSG|6"
   },
   "portugal": {
    "R": [
-    [
-     "Benfica",
-     "Braga",
-     3,
-     2,
-     "lun 14 dic"
-    ],
     [
      "Alverca",
      "Gil Vicente",
@@ -519,6 +627,14 @@
      null,
      null,
      "mié 30 · 21:15"
+    ],
+    [
+     "Sporting CP",
+     "Santa Clara",
+     null,
+     null,
+     null,
+     "sáb 2 · 21:30"
     ]
    ],
    "S": "FC Porto|14|1|0|43;Benfica|13|1|1|40;Sporting CP|10|3|2|33;Santa Clara|7|5|3|26;Braga|7|3|5|24;Gil Vicente|7|3|5|24;Arouca|6|5|4|23;Académico Viseu|6|3|6|21;Alverca|5|3|7|18;Famalicão|4|5|6|17;Nacional|5|2|8|17;Moreirense|4|4|7|16;Vitória SC|3|6|6|15;Estrela Amadora|3|6|6|15;Rio Ave|3|3|9|12;Casa Pia|2|5|8|11;Marítimo|2|3|9|9;Estoril Praia|1|3|10|6",
