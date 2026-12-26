@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T14:00+01:00",
- "label": "25 dic",
+ "updated": "2026-12-26T13:20+01:00",
+ "label": "26 dic",
  "leagues": {
   "laliga": {
    "R": [
@@ -147,6 +147,14 @@
      null,
      null,
      "dom 3 · 21:00"
+    ],
+    [
+     "Betis",
+     "Alavés",
+     null,
+     null,
+     null,
+     "lun 4 · 21:00"
     ]
    ],
    "S": "Barcelona|17|0|1|51;Real Madrid|14|1|3|43;Atlético|12|2|4|38;Betis|9|4|4|31;Sevilla|8|5|4|29;Athletic|7|6|4|27;Villarreal|8|3|6|27;R. Sociedad|8|1|9|25;Alavés|6|6|5|24;Espanyol|5|6|6|21;Rayo|6|3|8|21;Racing|6|3|8|21;Deportivo|4|7|6|19;Osasuna|5|4|8|19;Valencia|4|5|8|17;Getafe|4|4|9|16;Celta|2|8|7|14;Levante|2|7|8|13;Elche|2|6|9|12;Málaga|0|5|12|5",
