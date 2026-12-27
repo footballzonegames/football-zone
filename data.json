@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T13:20+01:00",
- "label": "26 dic",
+ "updated": "2026-12-27T13:35+01:00",
+ "label": "27 dic",
  "leagues": {
   "laliga": {
    "R": [
@@ -163,55 +163,6 @@
   "premier": {
    "R": [
     [
-     "Brentford",
-     "Newcastle",
-     1,
-     4,
-     "sáb 19 dic"
-    ],
-    [
-     "Leeds",
-     "Fulham",
-     3,
-     0,
-     "sáb 19 dic"
-    ],
-    [
-     "Man. City",
-     "Hull",
-     2,
-     1,
-     "sáb 19 dic"
-    ],
-    [
-     "Bournemouth",
-     "Coventry",
-     1,
-     1,
-     "sáb 19 dic"
-    ],
-    [
-     "Liverpool",
-     "Tottenham",
-     2,
-     1,
-     "sáb 19 dic"
-    ],
-    [
-     "Brighton",
-     "Ipswich",
-     4,
-     0,
-     "dom 20 dic"
-    ],
-    [
-     "Nott. Forest",
-     "Everton",
-     2,
-     1,
-     "dom 20 dic"
-    ],
-    [
      "Sunderland",
      "Crystal Palace",
      2,
@@ -231,65 +182,58 @@
      0,
      2,
      "lun 21 dic"
-    ]
-   ],
-   "P": [
+    ],
     [
      "Aston Villa",
      "Leeds",
-     null,
-     null,
-     null,
-     "sáb 26 · 13:30"
+     2,
+     0,
+     "sáb 26 dic"
     ],
     [
      "Everton",
      "Sunderland",
-     null,
-     null,
-     null,
-     "sáb 26 · 16:00"
+     0,
+     2,
+     "sáb 26 dic"
     ],
     [
      "Fulham",
      "Brighton",
-     null,
-     null,
-     null,
-     "sáb 26 · 16:00"
+     0,
+     4,
+     "sáb 26 dic"
     ],
     [
      "Tottenham",
      "Bournemouth",
-     null,
-     null,
-     null,
-     "sáb 26 · 16:00"
+     1,
+     0,
+     "sáb 26 dic"
     ],
     [
      "Ipswich",
      "Brentford",
-     null,
-     null,
-     null,
-     "sáb 26 · 16:00"
+     0,
+     0,
+     "sáb 26 dic"
     ],
     [
      "Hull",
      "Liverpool",
-     null,
-     null,
-     null,
-     "sáb 26 · 18:30"
+     1,
+     1,
+     "sáb 26 dic"
     ],
     [
      "Newcastle",
      "Man. City",
-     null,
-     null,
-     null,
-     "sáb 26 · 21:00"
-    ],
+     1,
+     2,
+     "sáb 26 dic"
+    ]
+   ],
+   "P": [
     [
      "Coventry",
      "Chelsea",
@@ -313,10 +257,66 @@
      null,
      null,
      "dom 27 · 20:00"
+    ],
+    [
+     "Hull",
+     "Leeds",
+     null,
+     null,
+     null,
+     "mar 29 · 20:30"
+    ],
+    [
+     "Tottenham",
+     "Brighton",
+     null,
+     null,
+     null,
+     "mar 29 · 20:30"
+    ],
+    [
+     "Everton",
+     "Man. City",
+     null,
+     null,
+     null,
+     "mar 29 · 21:15"
+    ],
+    [
+     "Fulham",
+     "Arsenal",
+     null,
+     null,
+     null,
+     "mié 30 · 20:30"
+    ],
+    [
+     "Coventry",
+     "Brentford",
+     null,
+     null,
+     null,
+     "mié 30 · 20:30"
+    ],
+    [
+     "Newcastle",
+     "Nott. Forest",
+     null,
+     null,
+     null,
+     "mié 30 · 20:30"
+    ],
+    [
+     "Man. United",
+     "Sunderland",
+     null,
+     null,
+     null,
+     "mié 30 · 20:30"
     ]
    ],
-   "S": "Arsenal|11|4|1|37;Man. City|9|4|3|31;Brighton|9|3|4|30;Liverpool|8|5|3|29;Leeds|7|6|3|27;Brentford|6|7|3|25;Aston Villa|6|7|3|25;Newcastle|7|4|5|25;Hull|6|6|4|24;Chelsea|7|2|7|23;Bournemouth|6|5|5|23;Tottenham|5|5|6|20;Nott. Forest|4|6|6|18;Everton|4|6|6|18;Coventry|5|1|10|16;Sunderland|3|5|8|14;Fulham|2|7|7|13;Crystal Palace|3|3|10|12;Ipswich|3|3|10|12;Man. United|2|5|9|11",
-   "G": "Erling Haaland|Man. City|15;Dominic Calvert-Lewin|Leeds|9;Nicolas Jackson|Aston Villa|9;Harvey Barnes|Newcastle|8;Alysson|Aston Villa|8;Thierno Barry|Everton|7;Alexander Isak|Liverpool|7;Bruno Fernandes|Man. United|7"
+   "S": "Arsenal|11|4|1|37;Man. City|10|4|3|34;Brighton|10|3|4|33;Liverpool|8|6|3|30;Aston Villa|7|7|3|28;Leeds|7|6|4|27;Brentford|6|8|3|26;Hull|6|7|4|25;Newcastle|7|4|6|25;Chelsea|7|2|7|23;Tottenham|6|5|6|23;Bournemouth|6|5|6|23;Nott. Forest|4|6|6|18;Everton|4|6|7|18;Sunderland|4|5|8|17;Coventry|5|1|10|16;Fulham|2|7|8|13;Ipswich|3|4|10|13;Crystal Palace|3|3|10|12;Man. United|2|5|9|11",
+   "G": "Erling Haaland|Man. City|16;Nicolas Jackson|Aston Villa|10;Dominic Calvert-Lewin|Leeds|9;Harvey Barnes|Newcastle|8;Alysson|Aston Villa|8;Thierno Barry|Everton|7;Alexander Isak|Liverpool|7;Bruno Fernandes|Man. United|7"
   },
   "seriea": {
    "R": [
