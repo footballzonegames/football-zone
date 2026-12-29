@@ -1,37 +1,9 @@
 {
- "updated": "2026-12-28T16:25+01:00",
- "label": "28 dic",
+ "updated": "2026-12-29T15:28+01:00",
+ "label": "29 dic",
  "leagues": {
   "laliga": {
    "R": [
-    [
-     "Sevilla",
-     "Racing",
-     4,
-     0,
-     "sáb 19 dic"
-    ],
-    [
-     "Valencia",
-     "Espanyol",
-     0,
-     2,
-     "sáb 19 dic"
-    ],
-    [
-     "Osasuna",
-     "Villarreal",
-     1,
-     3,
-     "sáb 19 dic"
-    ],
-    [
-     "Barcelona",
-     "R. Sociedad",
-     3,
-     0,
-     "sáb 19 dic"
-    ],
     [
      "Rayo",
      "Málaga",
@@ -321,27 +293,6 @@
   "seriea": {
    "R": [
     [
-     "Sassuolo",
-     "Parma",
-     4,
-     1,
-     "sáb 19 dic"
-    ],
-    [
-     "Milan",
-     "Como",
-     1,
-     1,
-     "sáb 19 dic"
-    ],
-    [
-     "Roma",
-     "Juventus",
-     0,
-     3,
-     "sáb 19 dic"
-    ],
-    [
      "Fiorentina",
      "Bologna",
      1,
@@ -465,41 +416,6 @@
   "bundes": {
    "R": [
     [
-     "Elversberg",
-     "Hamburgo",
-     1,
-     1,
-     "sáb 19 dic"
-    ],
-    [
-     "Leverkusen",
-     "Frankfurt",
-     4,
-     1,
-     "sáb 19 dic"
-    ],
-    [
-     "Mainz",
-     "Colonia",
-     2,
-     2,
-     "sáb 19 dic"
-    ],
-    [
-     "Augsburg",
-     "Paderborn",
-     3,
-     2,
-     "sáb 19 dic"
-    ],
-    [
-     "Leipzig",
-     "Dortmund",
-     2,
-     0,
-     "sáb 19 dic"
-    ],
-    [
      "Friburgo",
      "Stuttgart",
      2,
@@ -607,27 +523,6 @@
   "portugal": {
    "R": [
     [
-     "Alverca",
-     "Gil Vicente",
-     0,
-     1,
-     "sáb 19 dic"
-    ],
-    [
-     "Arouca",
-     "Casa Pia",
-     1,
-     1,
-     "sáb 19 dic"
-    ],
-    [
-     "Nacional",
-     "Moreirense",
-     1,
-     1,
-     "dom 20 dic"
-    ],
-    [
      "Estrela Amadora",
      "Marítimo",
      1,
@@ -675,33 +570,30 @@
      4,
      0,
      "dom 27 dic"
-    ]
-   ],
-   "P": [
+    ],
     [
      "Marítimo",
      "Braga",
-     null,
-     null,
-     null,
-     "lun 28 · 19:00"
+     0,
+     2,
+     "lun 28 dic"
     ],
     [
      "Gil Vicente",
      "Arouca",
-     null,
-     null,
-     null,
-     "lun 28 · 19:45"
+     1,
+     1,
+     "lun 28 dic"
     ],
     [
      "FC Porto",
      "Nacional",
-     null,
-     null,
-     null,
-     "lun 28 · 21:45"
-    ],
+     3,
+     1,
+     "lun 28 dic"
+    ]
+   ],
+   "P": [
     [
      "Casa Pia",
      "Famalicão",
@@ -759,32 +651,11 @@
      "lun 4 · 21:15"
     ]
    ],
-   "S": "FC Porto|14|1|0|43;Benfica|13|1|1|40;Sporting CP|10|3|2|33;Santa Clara|8|5|3|29;Braga|7|3|5|24;Gil Vicente|7|3|5|24;Arouca|6|5|4|23;Académico Viseu|6|3|6|21;Alverca|5|3|7|18;Famalicão|4|5|6|17;Nacional|5|2|8|17;Moreirense|4|4|7|16;Vitória SC|3|6|6|15;Estrela Amadora|3|6|7|15;Rio Ave|3|3|9|12;Casa Pia|2|5|8|11;Marítimo|2|3|9|9;Estoril Praia|1|3|10|6",
-   "G": "Vangelis Pavlidis|Benfica|18;Luis Suárez|Sporting CP|9;Georgios Koutsias|Famalicão|8;Barbero|Arouca|8;Gianluca Prestianni|Benfica|8;Borja Sainz|FC Porto|8;Gabriel Veiga|FC Porto|7;Pau Victor Delgado|Braga|7"
+   "S": "FC Porto|15|1|0|46;Benfica|13|1|1|40;Sporting CP|10|3|2|33;Santa Clara|8|5|3|29;Braga|8|3|5|27;Gil Vicente|7|4|5|25;Arouca|6|6|4|24;Académico Viseu|6|3|6|21;Alverca|5|3|7|18;Famalicão|4|5|6|17;Nacional|5|2|9|17;Moreirense|4|4|7|16;Vitória SC|3|6|6|15;Estrela Amadora|3|6|7|15;Rio Ave|3|3|9|12;Casa Pia|2|5|8|11;Marítimo|2|3|10|9;Estoril Praia|1|3|10|6",
+   "G": "Vangelis Pavlidis|Benfica|18;Borja Sainz|FC Porto|9;Luis Suárez|Sporting CP|9;Georgios Koutsias|Famalicão|8;Barbero|Arouca|8;Gianluca Prestianni|Benfica|8;Gabriel Veiga|FC Porto|7;Pau Victor Delgado|Braga|7"
   },
   "ered": {
    "R": [
-    [
-     "Excelsior",
-     "AZ",
-     1,
-     3,
-     "sáb 19 dic"
-    ],
-    [
-     "Fortuna Sittard",
-     "Sparta Rotterdam",
-     1,
-     2,
-     "sáb 19 dic"
-    ],
-    [
-     "Utrecht",
-     "Heerenveen",
-     0,
-     0,
-     "sáb 19 dic"
-    ],
     [
      "NEC",
      "ADO Den Haag",
