@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T15:25+01:00",
- "label": "1 ene",
+ "updated": "2027-01-02T13:58+01:00",
+ "label": "2 ene",
  "leagues": {
   "laliga": {
    "R": [],
@@ -92,13 +92,6 @@
   "premier": {
    "R": [
     [
-     "Hull",
-     "Leeds",
-     0,
-     5,
-     "mar 29 dic"
-    ],
-    [
      "Tottenham",
      "Brighton",
      1,
@@ -160,25 +153,16 @@
      0,
      4,
      "mié 30 dic"
-    ]
-   ],
-   "P": [
+    ],
     [
      "Leeds",
      "Everton",
-     null,
-     null,
-     null,
-     "vie 1 · 21:00"
-    ],
-    [
-     "Brighton",
-     "Man. United",
-     null,
-     null,
-     null,
-     "sáb 2 · 13:30"
-    ],
+     3,
+     1,
+     "vie 1 ene"
+    ]
+   ],
+   "P": [
     [
      "Brentford",
      "Crystal Palace",
@@ -242,22 +226,30 @@
      null,
      null,
      "dom 3 · 17:30"
+    ],
+    [
+     "Arsenal",
+     "Brentford",
+     null,
+     null,
+     null,
+     "mar 5 · 20:30"
+    ],
+    [
+     "Brighton",
+     "Bournemouth",
+     null,
+     null,
+     null,
+     "mar 5 · 20:30"
     ]
    ],
-   "S": "Arsenal|12|5|1|41;Man. City|10|5|3|35;Brighton|10|4|4|34;Liverpool|9|6|3|33;Leeds|8|6|4|30;Brentford|7|8|3|29;Chelsea|9|2|7|29;Aston Villa|7|7|4|28;Newcastle|7|5|6|26;Bournemouth|7|5|6|26;Hull|6|7|5|25;Tottenham|6|6|6|24;Nott. Forest|4|7|7|19;Everton|4|7|7|19;Man. United|4|5|9|17;Sunderland|4|5|9|17;Coventry|5|1|12|16;Fulham|2|7|9|13;Crystal Palace|3|4|11|13;Ipswich|3|4|11|13",
-   "G": "Erling Haaland|Man. City|16;Dominic Calvert-Lewin|Leeds|10;Harvey Barnes|Newcastle|10;Nicolas Jackson|Aston Villa|10;João Pedro|Chelsea|9;Bruno Fernandes|Man. United|8;Alysson|Aston Villa|8;Kai Havertz|Arsenal|7"
+   "S": "Arsenal|12|5|1|41;Brighton|11|4|4|37;Man. City|10|5|3|35;Leeds|9|6|4|33;Liverpool|9|6|3|33;Brentford|7|8|3|29;Chelsea|9|2|7|29;Aston Villa|7|7|4|28;Newcastle|7|5|6|26;Bournemouth|7|5|6|26;Hull|6|7|5|25;Tottenham|6|6|6|24;Nott. Forest|4|7|7|19;Everton|4|7|8|19;Man. United|4|5|10|17;Sunderland|4|5|9|17;Coventry|5|1|12|16;Fulham|2|7|9|13;Crystal Palace|3|4|11|13;Ipswich|3|4|11|13",
+   "G": "Erling Haaland|Man. City|16;Dominic Calvert-Lewin|Leeds|11;Harvey Barnes|Newcastle|10;Nicolas Jackson|Aston Villa|10;João Pedro|Chelsea|9;Bruno Fernandes|Man. United|8;Alysson|Aston Villa|8;Kai Havertz|Arsenal|7"
   },
   "seriea": {
    "R": [],
    "P": [
-    [
-     "Cagliari",
-     "Genoa",
-     null,
-     null,
-     null,
-     "sáb 2 · 12:30"
-    ],
     [
      "Torino",
      "Venezia",
@@ -329,9 +321,17 @@
      null,
      null,
      "dom 3 · 20:45"
+    ],
+    [
+     "Genoa",
+     "Monza",
+     null,
+     null,
+     null,
+     "mar 5 · 18:30"
     ]
    ],
-   "S": "Lazio|13|3|0|42;Inter|11|4|1|37;Milan|10|5|1|35;Roma|10|3|3|33;Como|10|3|3|33;Juventus|8|3|5|27;Frosinone|8|3|5|27;Bologna|7|4|5|25;Atalanta|6|5|5|23;Napoli|5|6|5|21;Torino|5|4|7|19;Monza|6|1|9|19;Cagliari|5|2|9|17;Genoa|5|2|9|17;Sassuolo|4|3|9|15;Lecce|4|1|11|13;Fiorentina|3|3|10|12;Udinese|3|3|10|12;Venezia|3|2|11|11;Parma|3|2|11|11",
+   "S": "Lazio|13|3|0|42;Inter|11|4|1|37;Milan|10|5|1|35;Roma|10|3|3|33;Como|10|3|3|33;Juventus|8|3|5|27;Frosinone|8|3|5|27;Bologna|7|4|5|25;Atalanta|6|5|5|23;Napoli|5|6|5|21;Cagliari|6|2|9|20;Torino|5|4|7|19;Monza|6|1|9|19;Genoa|5|2|10|17;Sassuolo|4|3|9|15;Lecce|4|1|11|13;Fiorentina|3|3|10|12;Udinese|3|3|10|12;Venezia|3|2|11|11;Parma|3|2|11|11",
    "G": "Donyell Malen|Roma|14;Gustavo Varela|Monza|13;Nikola Krstović|Atalanta|11;Marcus Thuram-Ulien|Inter|10;Francesco Esposito|Inter|9;Antonio Raimondo|Frosinone|9;Anastasios Douvikas|Como|7;Mateo Pellegrino|Fiorentina|7"
   },
   "bundes": {
@@ -502,27 +502,6 @@
      "dom 27 dic"
     ],
     [
-     "Marítimo",
-     "Braga",
-     0,
-     2,
-     "lun 28 dic"
-    ],
-    [
-     "Gil Vicente",
-     "Arouca",
-     1,
-     1,
-     "lun 28 dic"
-    ],
-    [
-     "FC Porto",
-     "Nacional",
-     3,
-     1,
-     "lun 28 dic"
-    ],
-    [
      "Casa Pia",
      "Famalicão",
      2,
@@ -535,13 +514,6 @@
      3,
      1,
      "mar 29 dic"
-    ],
-    [
-     "Estoril Praia",
-     "Alverca",
-     1,
-     1,
-     "mié 30 dic"
     ]
    ],
    "P": [
